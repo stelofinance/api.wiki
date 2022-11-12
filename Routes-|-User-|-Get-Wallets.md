@@ -8,8 +8,8 @@ This route utilizes [user session security](#).
 ```json
 [
   {
-    id: 0
-    address: ""
+    id: 0,
+    address: "",
     user_id: 0
   }
 ]
