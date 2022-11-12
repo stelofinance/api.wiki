@@ -1,4 +1,4 @@
-The user routes are used for retrieving/updating any personal account information.
+The `/user` routes are used for retrieving/updating any personal account information.
 ## Security
 All routes in `/user` utilize user session security, learn how to use it [here](#)
 ## Routes
