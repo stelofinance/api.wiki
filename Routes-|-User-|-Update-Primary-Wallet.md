@@ -13,9 +13,10 @@ This route utilizes [user session security](#).
   * int
   * required
 ## Responses
-* 200: Primary wallet updated
-* 400
-  * [G000](#): Invalid JSON Body
-* 404
-  * [U003](#): User Not Found
-  * [U002](#): Wallet Not Found
+### 200
+* Primary wallet updated
+### 400
+* [G000](#): Invalid JSON Body
+### 404
+* [U003](#): User Not Found
+* [U002](#): Wallet Not Found
