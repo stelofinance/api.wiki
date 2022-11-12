@@ -1,19 +1,16 @@
 This route is for updating your username
 > **PUT** `https://api.stelo.finance/user/username`
-## Security
-This route utilizes [user session security](#).
-## Body
+#### Security
+This route requires a [user session](#).
+#### Body
 ```json
 {
   "username": ""
 }
 ```
-* username
-  * string
-  * required
-  * minimum 2 characters
-  * maximum 32 characters
-  * Must be alphanum
+Field Name | Type | Description
+---|:---:|---
+username | `string` | **REQUIRED**. Minimum of 2 characters, maximum of 32, and must be an alphanum. 
 ## Responses
 ### 200
 * Username updated
