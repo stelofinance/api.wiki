@@ -1,4 +1,4 @@
-The wallet routes are used for any requests pertaining to your currently active wallet.
+The `/wallet` routes are used for any requests pertaining to your currently active wallet.
 ## Security
 Most routes in `/wallet` utilize wallet session security, learn how to use it [here](#). However, a few utilize [user session](#) security.
 ## Routes
