@@ -18,5 +18,5 @@ This route utilizes [user session security](#).
 ## Responses
 * 200: Username updated
 * 400
-  * G000: Invalid JSON Body
-  * U000: Username Taken
+  * [G000](#): Invalid JSON Body
+  * [U000](#): Username Taken
