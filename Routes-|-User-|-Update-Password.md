@@ -15,6 +15,7 @@ This route utilizes [user session security](#).
   * minimum 8 characters
   * maximum 32 characters
 ## Responses
-* 200: Password updated
-* 400
-  * [G000](#): Invalid JSON Body
+### 200
+* Password updated
+### 400
+* [G000](#): Invalid JSON Body
