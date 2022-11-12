@@ -16,7 +16,8 @@ This route utilizes [user session security](#).
   * maximum 32 characters
   * Must be alphanum
 ## Responses
-* 200: Username updated
-* 400
-  * [G000](#): Invalid JSON Body
-  * [U000](#): Username Taken
+### 200
+* Username updated
+### 400
+* [G000](#): Invalid JSON Body
+* [U000](#): Username Taken
