@@ -1,8 +1,8 @@
 This route is for updating your username
 > **PUT** `https://api.stelo.finance/user/username`
-#### Security
+### Security
 This route requires a [user session](#).
-#### Body
+### Body
 ```json
 {
   "username": ""
